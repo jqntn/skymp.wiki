@@ -21,6 +21,7 @@ Branch: `feat/coop-party`.
 | [[Quest Sync]] | The quest log, the quest authority, replay at login, quest NPCs |
 | [[Start After Helgen]] | The start point and the quest seed |
 | [[Testing and Limits]] | Automated checks, playtest steps, known limits, next steps |
+| [[Rolling Release]] | Automatic client updates for testers through the game server |
 
 ## Status
 
